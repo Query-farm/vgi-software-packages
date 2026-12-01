@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Protocol vgi.v3 3.4: `@query-farm/vgi` ~0.50.0 → ~0.52.3, `@query-farm/vgi-rpc` ^0.29.7 → ^0.30.3,
+  Haybarn 2.0.0rc11 → 2.0.1rc3 for tests (the released vgi extension rejects 3.3 workers).
+
 ## 0.2.0 (2026-11-13)
 
 - Add Packagist, pub.dev, Hex, CRAN, Bioconductor and vcpkg package adapters.
