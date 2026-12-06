@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 2 updates (#16)
+  - Bump the npm group with 4 updates (#17)
+
 ## 0.2.1 (2026-12-01)
 
 - Protocol vgi.v3 3.4: `@query-farm/vgi` ~0.50.0 → ~0.52.3, `@query-farm/vgi-rpc` ^0.29.7 → ^0.30.3,
